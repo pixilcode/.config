@@ -11,37 +11,37 @@
   "icon_theme": {
     "mode": "light",
     "light": "Zed (Default)",
-    "dark": "Zed (Default)"
+    "dark": "Zed (Default)",
   },
   "edit_predictions": {
     "ollama": {
-      "model": "gpt-oss:20b"
+      "model": "gpt-oss:20b",
     },
-    "provider": "ollama"
+    "provider": "ollama",
   },
   "cli_default_open_behavior": "new_window",
   "theme": {
     "mode": "light",
     "light": "One Light",
-    "dark": "One Dark"
+    "dark": "One Dark",
   },
   "agent_servers": {
     "opencode": {
-      "type": "registry"
-    }
+      "type": "registry",
+    },
   },
   "agent": {
     "default_model": {
       "provider": "ollama",
       "model": "gpt-oss:20b",
-      "enable_thinking": true
+      "enable_thinking": true,
     },
     "dock": "left",
     "default_width": 600,
-    "play_sound_when_agent_done": "always"
+    "play_sound_when_agent_done": "always",
   },
   "minimap": {
-    "show": "auto"
+    "show": "auto",
   },
   "helix_mode": true,
   "ui_font_size": 14,
@@ -49,32 +49,35 @@
   "multi_cursor_modifier": "cmd_or_ctrl",
   "project_panel": {
     "default_width": 300,
-    "dock": "right"
+    "dock": "right",
   },
   "outline_panel": {
     "default_width": 300,
-    "dock": "right"
+    "dock": "right",
   },
   "collaboration_panel": {
     "dock": "left",
-    "button": false
+    "button": false,
   },
   "git_panel": {
-    "dock": "right"
+    "dock": "right",
   },
   "show_call_status_icon": false,
   "terminal": {
     "shell": {
-      "program": "/usr/bin/nu"
-    }
+      "program": "/usr/bin/nu",
+    },
+  },
+  "file_types": {
+    "Racket": ["pp", "pmd", "pm"],
   },
   "lsp": {
     "rust-analyzer": {
       "initialization_options": {
         "check": {
-          "command": "clippy"
-        }
-      }
+          "command": "clippy",
+        },
+      },
     },
     "nim": {
       "settings": {
@@ -84,58 +87,58 @@
         "projectMapping": [
           {
             "projectFile": "main.nim",
-            "fileRegex": ".*\\.nim"
+            "fileRegex": ".*\\.nim",
           },
           {
             "projectFile": "tests/all.nim",
-            "fileRegex": "tests/.*\\.nim"
-          }
-        ]
-      }
+            "fileRegex": "tests/.*\\.nim",
+          },
+        ],
+      },
     },
     "deno": {
       "settings": {
         "deno": {
-          "enable": true
-        }
-      }
-    }
+          "enable": true,
+        },
+      },
+    },
   },
   "languages": {
     "Nim": {
       "formatter": {
         "external": {
           "command": "nph",
-          "arguments": ["-"]
-        }
-      }
+          "arguments": ["-"],
+        },
+      },
     },
     "JavaScript": {
       "language_servers": [
         "deno",
         "!typescript-language-server",
         "!vtsls",
-        "!eslint"
+        "!eslint",
       ],
-      "formatter": "language_server"
+      "formatter": "language_server",
     },
     "TypeScript": {
       "language_servers": [
         "deno",
         "!typescript-language-server",
         "!vtsls",
-        "!eslint"
+        "!eslint",
       ],
-      "formatter": "language_server"
+      "formatter": "language_server",
     },
     "TSX": {
       "language_servers": [
         "deno",
         "!typescript-language-server",
         "!vtsls",
-        "!eslint"
+        "!eslint",
       ],
-      "formatter": "language_server"
-    }
-  }
+      "formatter": "language_server",
+    },
+  },
 }
